@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#000000">
+
+    <title>AB NETWORK</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-icon">AB</div>
+                <div>
+                    <h1>AB NETWORK</h1>
+                    <span>COMMUNICATION NETWORK</span>
+                </div>
+            </div>
+
+            <div class="connection">
+                <span class="status-dot" id="statusDot"></span>
+                <span id="connectionStatus">Connecting...</span>
+            </div>
+        </header>
+
+        <main class="main">
+
+            <aside class="sidebar">
+                <div class="sidebar-heading">
+                    <h2>Messages</h2>
+                    <span class="online-count" id="onlineCount">0 online</span>
+                </div>
+
+                <div class="conversation active">
+                    <div class="avatar">AB</div>
+                    <div class="conversation-info">
+                        <strong>Network Lobby</strong>
+                        <span id="lastPreview">Start a conversation</span>
+                    </div>
+                    <span class="conversation-time">NOW</span>
+                </div>
+
+                <div class="sidebar-footer">
+                    <span>AB NETWORK</span>
+                    <span>VERSION 0.1.0</span>
+                </div>
+            </aside>
+
+            <section class="chat">
+
+                <div class="chat-header">
+                    <div class="avatar">AB</div>
+
+                    <div class="chat-title">
+                        <strong>Network Lobby</strong>
+                        <span>Shared testing room</span>
+                    </div>
+
+                    <div class="chat-menu">•••</div>
+                </div>
+
+                <div class="messages" id="messages">
+                    <div class="welcome">
+                        <div class="welcome-icon">AB</div>
+                        <h2>Welcome to AB NETWORK</h2>
+                        <p>Your communication starts here.</p>
+                    </div>
+                </div>
+
+                <form class="message-form" id="messageForm">
+                    <input
+                        id="messageInput"
+                        type="text"
+                        placeholder="Type a message..."
+                        maxlength="2000"
+                        autocomplete="off"
+                    >
+
+                    <button type="submit" id="sendButton">
+                        SEND
+                    </button>
+                </form>
+
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            AB NETWORK &bull; REAL-TIME COMMUNICATION
+        </footer>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+
+</body>
+</html>
